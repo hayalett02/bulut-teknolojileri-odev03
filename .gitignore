@@ -1,0 +1,17 @@
+# Laravel
+laravel-notes/vendor/
+laravel-notes/.env
+laravel-notes/storage/*.key
+laravel-notes/storage/framework/cache/*
+laravel-notes/storage/framework/sessions/*
+laravel-notes/storage/framework/views/*
+laravel-notes/storage/logs/*
+laravel-notes/bootstrap/cache/*.php
+laravel-notes/database/*.sqlite
+
+# Workers
+workers-notes/node_modules/
+workers-notes/.wrangler/
+
+# Reports / temp
+*.log
