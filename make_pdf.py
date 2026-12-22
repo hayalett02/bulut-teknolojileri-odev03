@@ -63,7 +63,7 @@ B("<b>Özet:</b> Bu raporda basit bir Laravel web uygulaması (Not Panosu) geli�
 
 H2("Teslim bağlantıları")
 bullet([
-    "<b>Kaynak kodu (yerel Git deposu):</b> <font name='Consolas' size='8'>C:\\Users\\Hayalet\\Documents\\Default Project\\odev03</font> (Laravel + Workers kodu, .env ve node_modules/vendor hariç)",
+    "<b>Kaynak kodu (GitHub, herkese açık):</b> https://github.com/hayalett02/bulut-teknolojileri-odev03 (Laravel + Workers kodu, .env ve node_modules/vendor hariç)",
     "<b>Cloudflare Workers yayın adresi (HTTPS):</b> https://not-panosu-odev03.kahramanyasin92.workers.dev/",
     "<b>Workers ek sayfa:</b> https://not-panosu-odev03.kahramanyasin92.workers.dev/notlar",
     "<b>Workers API uç noktası:</b> https://not-panosu-odev03.kahramanyasin92.workers.dev/api/notlar",
